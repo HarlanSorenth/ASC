@@ -162,3 +162,9 @@ ASC is built with the hope that it can genuinely help everyone improve their rev
 Thanks to the [Androguard](https://github.com/androguard/androguard) project
 for providing the Android reverse-engineering and DEX analysis foundation used
 by Droid ASC.
+
+
+## 🪟 Windows Note
+Anti-virus software may false-positive. Source code is open for audit.
+## 📄 License
+MIT
